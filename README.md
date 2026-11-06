@@ -23,6 +23,7 @@ Lab work for three courses. Each course links to its lab folders; open a lab to 
 | Lab 3 | 5 | [WT/Lab-3](WT/Lab-3) |
 | Lab 4 | 4 | [WT/Lab-4](WT/Lab-4) |
 | Lab 5 | 5 | [WT/Lab-5](WT/Lab-5) |
+| Lab 6 | 4 | [WT/Lab-6](WT/Lab-6) |
 
 ## Software Construction & Development (SCD)
 

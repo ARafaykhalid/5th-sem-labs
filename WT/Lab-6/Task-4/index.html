@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grade Calculator</title>
+  </head>
+  <body>
+    <h1>Student Grade Calculator</h1>
+
+    <label for="scoreInput">Enter Your Score (0-100):</label>
+
+    <input
+      type="number"
+      id="scoreInput"
+      min="0"
+      max="100"
+      placeholder="Enter score" />
+
+    <button onclick="calculateGrade()">Calculate Grade</button>
+
+    <div id="gradeResult"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
