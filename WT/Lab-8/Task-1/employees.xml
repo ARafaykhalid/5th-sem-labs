@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<employees>
+  <employee id="101">
+    <name>Ali Ahmed</name>
+    <department>IT</department>
+    <salary>80000</salary>
+    <experience>4</experience>
+  </employee>
+  <employee id="102">
+    <name>Sara Khan</name>
+    <department>HR</department>
+    <salary>65000</salary>
+    <experience>3</experience>
+  </employee>
+  <employee id="103">
+    <name>Hassan Raza</name>
+    <department>Finance</department>
+    <salary>75000</salary>
+    <experience>5</experience>
+  </employee>
+  <employee id="104">
+    <name>Ayesha Malik</name>
+    <department>IT</department>
+    <salary>90000</salary>
+    <experience>6</experience>
+  </employee>
+  <employee id="105">
+    <name>Usman Ali</name>
+    <department>HR</department>
+    <salary>70000</salary>
+    <experience>4</experience>
+  </employee>
+  <employee id="106">
+    <name>Noor Fatima</name>
+    <department>Finance</department>
+    <salary>85000</salary>
+    <experience>5</experience>
+  </employee>
+</employees>

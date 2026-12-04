@@ -1,12 +1,15 @@
 # LMS Project — Maintenance Guide
 
 ## Build
+
 mvn clean install
 
 ## Test
+
 mvn test
 
 ## Run
+
 java -cp target/classes com.hitms.lms.Main
 
 ## Notes for contributors

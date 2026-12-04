@@ -1,0 +1,44 @@
+[
+  {
+    "id": 101,
+    "name": "Ali Ahmed",
+    "department": "IT",
+    "salary": 80000,
+    "experience": 4
+  },
+  {
+    "id": 102,
+    "name": "Sara Khan",
+    "department": "HR",
+    "salary": 65000,
+    "experience": 3
+  },
+  {
+    "id": 103,
+    "name": "Hassan Raza",
+    "department": "Finance",
+    "salary": 75000,
+    "experience": 5
+  },
+  {
+    "id": 104,
+    "name": "Ayesha Malik",
+    "department": "IT",
+    "salary": 90000,
+    "experience": 6
+  },
+  {
+    "id": 105,
+    "name": "Usman Ali",
+    "department": "HR",
+    "salary": 70000,
+    "experience": 4
+  },
+  {
+    "id": 106,
+    "name": "Noor Fatima",
+    "department": "Finance",
+    "salary": 85000,
+    "experience": 5
+  }
+]

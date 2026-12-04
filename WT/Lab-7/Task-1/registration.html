@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="validate.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <h1>Student Registration</h1>
+      <p>Roll No: 24BSSW038</p>
+      <p>Complete the form below to register for a degree program.</p>
+
+      <form id="registrationForm" novalidate>
+        <div class="field">
+          <label for="fullName">Student Full Name</label>
+          <input
+            id="fullName"
+            name="fullName"
+            type="text"
+            autocomplete="name"
+            aria-describedby="nameCount nameError"
+          />
+          <small id="nameCount">Characters entered: 0</small>
+          <span class="error" id="nameError" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="email">Registration Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            aria-describedby="emailError"
+          />
+          <span class="error" id="emailError" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone Number</label>
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            inputmode="numeric"
+            autocomplete="tel"
+            aria-describedby="phoneError"
+          />
+          <span class="error" id="phoneError" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            autocomplete="new-password"
+            aria-describedby="passwordError"
+          />
+          <span class="error" id="passwordError" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="confirmPassword">Confirm Password</label>
+          <input
+            id="confirmPassword"
+            name="confirmPassword"
+            type="password"
+            autocomplete="new-password"
+            aria-describedby="confirmPasswordError"
+          />
+          <span
+            class="error"
+            id="confirmPasswordError"
+            aria-live="polite"
+          ></span>
+        </div>
+
+        <div class="field">
+          <label for="degreeProgram">Degree Program</label>
+          <select
+            id="degreeProgram"
+            name="degreeProgram"
+            aria-describedby="selectedProgram degreeError"
+          >
+            <option value="">Select a program</option>
+            <option value="BSCS">BSCS</option>
+            <option value="BSSW">BSSW</option>
+            <option value="BSFT">BSFT</option>
+            <option value="BBA">BBA</option>
+            <option value="BSMT">BSMT</option>
+          </select>
+          <small id="selectedProgram">Selected program: None</small>
+          <span class="error" id="degreeError" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label class="checkbox-label" for="terms">
+            <input
+              id="terms"
+              name="terms"
+              type="checkbox"
+              aria-describedby="termsError"
+            />
+            I agree to the Terms and Conditions
+          </label>
+          <span class="error" id="termsError" aria-live="polite"></span>
+        </div>
+
+        <button id="registerButton" type="submit">Submit Registration</button>
+      </form>
+
+      <section class="session" aria-label="Current page session">
+        <p>
+          Registrations completed: <strong id="registrationCount">0</strong>
+        </p>
+      </section>
+      <section id="registrationResult" aria-live="polite"></section>
+    </main>
+  </body>
+</html>

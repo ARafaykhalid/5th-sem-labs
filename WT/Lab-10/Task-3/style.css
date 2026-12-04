@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f5f8;
+  color: #243447;
+  margin: 0;
+  padding: 28px;
+}
+main {
+  max-width: 960px;
+  margin: auto;
+  background: white;
+  padding: 26px;
+  border-radius: 8px;
+}
+h1 {
+  color: #173b64;
+  margin-top: 0;
+}
+h2 {
+  margin-top: 24px;
+}
+.student {
+  color: #53667b;
+}
+label {
+  display: inline-block;
+  margin: 10px 10px 10px 0;
+}
+input,
+select,
+button {
+  font: inherit;
+  padding: 9px;
+  margin: 4px;
+}
+button {
+  background: #235b92;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover {
+  background: #173b64;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 16px;
+}
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #d5dee8;
+}
+th {
+  background: #e9f0f7;
+}
+.out-of-stock {
+  background: #ffe4e4;
+  color: #a21d1d;
+}
+.message {
+  padding: 10px;
+  background: #eef5fc;
+}
+.error {
+  color: #a21d1d;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.card {
+  background: #e9f0f7;
+  padding: 14px;
+  border-radius: 4px;
+  flex: 1;
+  min-width: 150px;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #eef5fc;
+  padding: 12px;
+}
